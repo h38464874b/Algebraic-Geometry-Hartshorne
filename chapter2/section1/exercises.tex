@@ -29,7 +29,7 @@
 
           \begin{proof} $ $ \vspace{0pt}
               \begin{itemize} [leftmargin=0cm]
-                  \item[(a)] It is true in general that kernels commute with limits and cokernels commmute with colimits in any abelian category, since kernels and cokernels can be realized as limits and colimits, respectively.
+                  \item[(a)] It is true in general that kernels commute with limits and cokernels commute with colimits in any abelian category, since kernels and cokernels can be realized as limits and colimits, respectively.
 
                   \item[(b)] $\varphi$ is injective $\Leftrightarrow$ $\ker{\varphi} = 0$ $\Leftrightarrow$ $(\ker{\varphi})_P = 0$ $\Leftrightarrow$ $\ker{\varphi_P} = 0$.
 
@@ -64,7 +64,7 @@
                         Define a sheaf $\fF$ on $S^1$ for a nonempty open subset $U$ of $S^1$ as
                         \begin{align*}
                             \fF(U) & = \{ \text{sections $s : U \to X$ with respect to $\pi_X$} \}                         \\
-                                           & = \{ \text{continuous maps $s : U \to X$ such that $\pi_X \circ s = \text{id}_U$} \},
+                                   & = \{ \text{continuous maps $s : U \to X$ such that $\pi_X \circ s = \text{id}_U$} \},
                         \end{align*}
                         and similarly define $\fG$ as the map that maps $U$ to the set of sections from  $U$ to $Y$ with respect to $\pi_Y$. If $s \in \fG(U)$  so that $\pi_Y \circ s = \text{id}_U$, then we can compose $s$ with $\tau$ so that $$\pi_X \circ (\tau \circ s) = (\pi_X \circ \tau) \circ s = \pi_Y \circ s = \text{id}_U,$$ which shows $\tau \circ s$ is a section from to $X$, so we can define a morphism $\tau_\# : \fG \to \fF$ induced by $\tau$ as
                         \begin{align*}
@@ -95,8 +95,8 @@
 
                   \item[(b)] By Exercise 2, We have the following equivalent statements:
                         \begin{align*}
-                             & 0 \to \fF' \to \fF \to \fF'' \to 0 \text{ is exact.}                 \\
-                             & \Leftrightarrow 0 \to \fF'_P \to \fF_P \to \fF''_P \to 0 \text{ is exact.}      \\
+                             & 0 \to \fF' \to \fF \to \fF'' \to 0 \text{ is exact.}                                                    \\
+                             & \Leftrightarrow 0 \to \fF'_P \to \fF_P \to \fF''_P \to 0 \text{ is exact.}                              \\
                              & \Leftrightarrow \fF_P' \subseteq \fF_P \text{ and } \fF_P'' \simeq \fF_P / \fF'_P \simeq (\fF / \fF')_P \\
                              & \Leftrightarrow \fF' \text{ is isomorphic to a subsheaf of $\fF$ and } \fF'' \cong \fF / \fF'.
                         \end{align*}
@@ -134,7 +134,8 @@
                       & \fF \oplus \fG \arrow[d, "\pi_1"] \arrow[r, "\pi_2"'] & \fG \\
                       & \fF                                                           &
                   \end{tikzcd} \]
-              we find the find a unique morphism $\alpha : \fH \to \fF \oplus \fG$ such that the diagram above commmutes. For any open $U \subseteq X$, define $\alpha(U) : \fH(U) \to (\fF \oplus \fG)(U)$ as $\alpha(h) = (\tau_1(h), \tau_2(h))$. Since $\alpha(U)$ is unique by the same universal property for abelian groups, $\alpha$ must be the desired unique morphism, and since the direct sum and direct product are essentially the same for finite collections, we have shown $\fF \oplus \fG$ is a direct sum and product in the category of presheaves.
+              we find the find a unique morphism $\alpha : \fH \to \fF \oplus \fG$ such that the diagram above commutes.
+              For any open $U \subseteq X$, define $\alpha(U) : \fH(U) \to (\fF \oplus \fG)(U)$ as $\alpha(h) = (\tau_1(h), \tau_2(h))$. Since $\alpha(U)$ is unique by the same universal property for abelian groups, $\alpha$ must be the desired unique morphism, and since the direct sum and direct product are essentially the same for finite collections, we have shown $\fF \oplus \fG$ is a direct sum and product in the category of presheaves.
 
               Now we show $\fF \oplus \fG$ is a sheaf. Let $U$ be an open subset of $X$, and let $\{ V_i \}$ be a cover of $U$ by open sets. If $(s, t) \in \Gamma(U, \fF \oplus \fG)$, then $(\restr{s}{U_i}, \restr{t}{U_i}) = \restr{(s, t)}{U_i} = 0$ by universal property nonsense, so $s = 0$ and $t = 0$. Also, if we have elements $(s_i, t_i) \in \Gamma(V_i, \fF \oplus \fG)$ such that for all $i, j$, $\restr{(s_i, t_i)}{V_i \cap V_j} = \restr{(s_j, t_j)}{V_i \cap V_j}$, then again $(\restr{s_i}{U_i \cap U_j}, \restr{t_i}{U_i \cap U_j}) =(\restr{s_j}{U_i \cap U_j}, \restr{t_j}{U_i \cap U_j})$ if and only if $\restr{s_i}{U_i \cap U_j} = \restr{s_j}{U_i \cap U_j}$ and $\restr{t_i}{U_i \cap U_j} = \restr{t_j}{U_i \cap U_j}$, so by the sheaf properties of $\fF$ and $\fG$, there exists $s \in \Gamma(U, \fF)$ and $t \in \Gamma(U, \fG)$ such that $\restr{(s, t)}{U_i} = (s_i, t_i)$.
           \end{proof}
@@ -284,14 +285,14 @@
               Hence, $\alpha_*$ and $\beta^*$ are bijections with inverses to each other.
           \end{proof}
 
-    % \item[\textbf{22.}] \textit{Glueing Sheaves.} Let $X$ be a topological space, let $\mathfrak{U} = \{ U_i \}$ be an open cover of $X$, and suppose we are given for each $i$ a sheaf $\fF_i$ on $U_i$, and for each $i$, $j$ an isomorphism $\varphi_{ij} : \restr{\fF_i}{U_i \cap U_j} \xrightarrow{\sim} \restr{\fF_j}{U_i \cap U_j}$ such that
-    %       \begin{itemize}
-    %           \item[(1)] for each $i$, $\varphi_{ii} = \text{id}$,
-    %           \item[(2)] and for each $i, j, k$, $\varphi_{ik} = \varphi_{jk} \circ \varphi_{ij}$ on $U_i \cap U_j \cap U_k$.
-    %       \end{itemize}
-    %       Then there exists a unique sheaf $\fF$ on $X$ together with isomorphisms $\psi_i : \restr{\fF}{U_i} \xrightarrow{\sim} \fF_i$ such that for each $i, j$, $\psi_j = \varphi_{ij} \circ \psi_i$ on $U_i \cap U_j$. We say loosely that $\fF$ is obtained by \textit{glueing} the sheaves $\fF_i$ via the isomorphisms $\varphi_{ij}$.
+          % \item[\textbf{22.}] \textit{Glueing Sheaves.} Let $X$ be a topological space, let $\mathfrak{U} = \{ U_i \}$ be an open cover of $X$, and suppose we are given for each $i$ a sheaf $\fF_i$ on $U_i$, and for each $i$, $j$ an isomorphism $\varphi_{ij} : \restr{\fF_i}{U_i \cap U_j} \xrightarrow{\sim} \restr{\fF_j}{U_i \cap U_j}$ such that
+          %       \begin{itemize}
+          %           \item[(1)] for each $i$, $\varphi_{ii} = \text{id}$,
+          %           \item[(2)] and for each $i, j, k$, $\varphi_{ik} = \varphi_{jk} \circ \varphi_{ij}$ on $U_i \cap U_j \cap U_k$.
+          %       \end{itemize}
+          %       Then there exists a unique sheaf $\fF$ on $X$ together with isomorphisms $\psi_i : \restr{\fF}{U_i} \xrightarrow{\sim} \fF_i$ such that for each $i, j$, $\psi_j = \varphi_{ij} \circ \psi_i$ on $U_i \cap U_j$. We say loosely that $\fF$ is obtained by \textit{glueing} the sheaves $\fF_i$ via the isomorphisms $\varphi_{ij}$.
 
-    %           {\color{red} Shame on James for skipping this ``standard exercise.''}
+          %           {\color{red} Shame on James for skipping this ``standard exercise.''}
 
 \end{enumerate}
 

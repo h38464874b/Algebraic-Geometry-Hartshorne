@@ -36,7 +36,7 @@
 \begin{proof} $ $ \vspace{0pt}
     \begin{itemize} [leftmargin=0cm]
         \item[(a)] We have already seen that $\varphi$ induces a homomorphism $\varphi^* : \fO(Y) \to \fO(X)$.
-        By (2.3), there exists an open affine variety $V$ in $Y$ containing $\varphi(P)$. Then $U = \varphi^{-1}(V)$ contains $P$, so $\fO_{P, X} \simeq \fO_{P, U}$ and $\fO_{\varphi(P), Y} \simeq \fO_{\varphi(P), V}$.
+        By (2.3), there exists an open affine variety $V$ in $Y$ containing $\varphi(P)$. Then $U = \varphi^{-1}(V)$ contains $P$, so $\fO_{P, X} \cong \fO_{P, U}$ and $\fO_{\varphi(P), Y} \cong \fO_{\varphi(P), V}$.
         By definition $f$ is a regular function defined in some open neighborhood of $\varphi(P)$ in $V$ such that $f(\varphi(P))$ is nonzero if and only if $\varphi^*f$ is nonzero at $P$.
         Thus, $\varphi^*f$ is a unit in $\fO_{P, U}$, so by the universal property of localization there exists a unique ring homeomorphism $\varphi_P^* : \fO_{\varphi(P),Y} \to \fO_{P, X}$.
 
@@ -69,7 +69,7 @@
    where $f$ and $g$ are homogenous elements of same degree in $S(Y)$ such that $g(\rho(P)) \neq 0$ (since we are only concerned with homogenous elements of degree $0$ in $S(Y)_{\goth{m}_P}$).
    Clearly $\rho_P^*$ is injective since $\overline{\theta}$ is injective, and $\rho_P^*$ maps $S(Y)_{(\goth{m}_{\rho(P)})}$ into $S(\P^n)_{(\goth{m}_P)}$ since $\theta(y_i)$ is of the same degree for all $0 \leq i \leq N$ and $\goth{a}$ is a homogenous ideal.
    To show it is surjective, suppose $h / k \in \fO_{P, \P^n}$ with $k(P) \neq 0$ and $h$, $k$ both homogenous of degree $e$.
-   We can assume $e$ is a multiple $d$ since $x_0$ is a unit in $\fO_{P, \P^n}$, and we can multiply $h / k$ by a sufficent power of $x_0 / x_0$ to obtain the desired degrees in the numerator and denominator.
+   We can assume $e$ is a multiple $d$ since $x_0$ is a unit in $\fO_{P, \P^n}$, and we can multiply $h / k$ by a sufficient power of $x_0 / x_0$ to obtain the desired degrees in the numerator and denominator.
    Then, each term in $h$ and $k$ is the product of monomials of degree $d$, and since $\overline{\theta}$ is surjective onto such elements, $\rho_P^*$ is surjective. Hence, $\rho_P^*$ is an isomorphism.
 \end{proof}
 
@@ -80,7 +80,7 @@
     If $f \in I(X)$, then viewing $f$ as a regular function on $\A^2$, $f^{-1}(0)$ is a closed and dense subset of $\A^2$, hence it equals to $\A^2$, hence $I(X) = (0)$.
     Thus, if $X$ is affine, then
     \begin{equation*}
-        \fO(X) = k[x, y] / I(X) \simeq k[x, y] = \fO(\A^2),
+        \fO(X) = k[x, y] / I(X) \cong k[x, y] = \fO(\A^2),
     \end{equation*}
     so by (3.5) and (3.7) $X \cong \A^2$ under the inclusion map, which is ridiculous.
 \end{proof}
@@ -88,7 +88,7 @@
 \item[\textbf{12.}] If $P$ is a point on a variety $X$, then $\dim{\fO_P} = \dim{X}$.
 
 \begin{proof}
-    We can find an open affine variety $Y$ in $X$ containing $P$, and since local rings behave well under open subsets, i.e. $\fO_{P, Y} \simeq \fO_{P, X}$, we can reduce to the affine case.
+    We can find an open affine variety $Y$ in $X$ containing $P$, and since local rings behave well under open subsets, i.e. $\fO_{P, Y} \cong \fO_{P, X}$, we can reduce to the affine case.
     Then, the statement follows from (3.2).
 \end{proof}
 
@@ -96,7 +96,7 @@
 \begin{itemize}
     \item[(a)] Show that $X \times Y \subseteq \A^{n + m}$ with its induced topology is irreducible. The affine variety $X \times Y$ is called the \textit{product} of $X$ and $Y$. Note that its topology is in general not equal to the product topology.
 
-    \item[(b)] Show that $A(X \times Y) \simeq A(X) \otimes_k A(Y)$.
+    \item[(b)] Show that $A(X \times Y) \cong A(X) \otimes_k A(Y)$.
 
     \item[(c)] Show that $X \times Y$ is a product in the category of varieties.
 
@@ -126,7 +126,7 @@
         We can repeat the argument for $Y_i = \{y \in Y \mid X \times Y \subseteq Z_i\}$, $i = 1, 2$ so that $Z_i = X \times Y_i$.
         This is only possible if $X = X_1$ and $Y = Y_1$, say, hence $Z_1 = X \times Y$.
         
-        \item[(b)] We clearly have $A(\A^{n + m}) \simeq A(\A^n) \otimes_k A(\A^m)$, where $A(\A^n) = k[x_1, \dots, x_n]$ and $A(\A^m) = k[y_1, \dots, y_m]$. Then, we have
+        \item[(b)] We clearly have $A(\A^{n + m}) \cong A(\A^n) \otimes_k A(\A^m)$, where $A(\A^n) = k[x_1, \dots, x_n]$ and $A(\A^m) = k[y_1, \dots, y_m]$. Then, we have
         \begin{equation*}
             I(X \times Y) = I(X) \otimes_k A(\A^m) + A(\A^n) \otimes_k I(Y),
         \end{equation*}
@@ -163,12 +163,12 @@
     \item[(a)] A conic in $\P^2$ can be covered by open affine varieties isomorphic to a conic in $\A^2$.
     Thus, it suffices to show all irreducible plane algebraic curves of degree $2$ are normal, that is we want to show an affine variety $X$ in $\A^2$ defined by the zero set of an irreducible quadratic polynomial $f$ in $k[x, y]$ is normal.
     Since being integrally closed is a local property, it suffices to show the affine coordinate ring $A(X) = k[x, y] / (f)$ is integrally closed.
-    We first prove (Ex. 1.1c), which states $A(X)$ is isomorphic to either $R = k[x, y] / (y - x^2)$ or $S = k[x, y] / (xy - 1) \simeq k[x, \frac{1}{x}]$.
+    We first prove (Ex. 1.1c), which states $A(X)$ is isomorphic to either $R = k[x, y] / (y - x^2)$ or $S = k[x, y] / (xy - 1) \cong k[x, \frac{1}{x}]$.
     For simplicity assume $\car k \neq 2$. Any quadratic polynomial can be written as
     \begin{equation*}
         f(x, y)  = Ax^2 + Bxy + Cy^2 + Dx + Ey + F
     \end{equation*}
-    We claim the following: if $B^2 - 4AC = 0$, then $A(X) \simeq R$, otherwise $A(X) \simeq S$. We proceed by showing that $X$ can be transformed to a variety of the form $y = x^2$ or $xy = 1$ using some affine transformations.
+    We claim the following: if $B^2 - 4AC = 0$, then $A(X) \cong R$, otherwise $A(X) \cong S$. We proceed by showing that $X$ can be transformed to a variety of the form $y = x^2$ or $xy = 1$ using some affine transformations.
 
     Suppose $B^2 - 4AC = 0$, then assume $C \neq 0$ (if $C = 0$, then $B = 0$, so we already have an equation of the desired form up to some translation and stretching), so we have
     \begin{equation*}
@@ -199,12 +199,12 @@
         f'(x, y) = xy + (\text{linear terms}).
     \end{equation*}
 
-    Since affine coordinate rings are invariant up to affine transformations, we have either $A(X) \simeq R$ or $A(X) \simeq S$.
+    Since affine coordinate rings are invariant up to affine transformations, we have either $A(X) \cong R$ or $A(X) \cong S$.
     The ring $R = k[x, y] / (y - x^2)$ is isomorphic to a polynomial ring over one variable, which is a factorial, hence it is integrally closed. The ring $S = k[x, x^{-1}]$ is a discrete valuation ring, which are integrally closed by (A.M. p. 94).
 
     \item[(b)] The quadric surface $Q_1$ can be covered by open affine varieties isomoprhic to the affine surface $z = xy$.
     The affine coordinate ring of such surface is isomorphic to $k[x, y]$, which is integrally closed, hence $Q_1$ is normal.
-    Similarily, $Q_2$ can be covered by open affine varieties isomoprhic to either $y = x^2$ or $xy = 1$, which was shown to be normal in (a).
+    Similarly, $Q_2$ can be covered by open affine varieties isomorphic to either $y = x^2$ or $xy = 1$, which was shown to be normal in (a).
 
     \item[(c)] The affine coordinate ring $A(Y)$ is isomorphic to $k[t^2, t^3]$. The quotient field is $k(t)$, and the element $t \in k(t)$ is integral over $k[t^2, t^3]$ since $(t)^2 - t^2 = 0$ but $t \notin k[t^2, t^3]$, hence $A(Y)$ is not integrally closed, hence $Y$ is not normal by (d).
 
@@ -215,7 +215,7 @@
     Then, $B$ is a finitely generated $k$-algebra by (3.9A), and it is a subring of a field, so it is an integral domain, which means it defines an affine variety.
     Let $\hat{Y}$ be an affine variety with coordinate ring $A(\hat{Y}) = B$, and let $\pi : \hat{Y} \to Y$ be the morphism induced by the inclusion map $A(Y) \hookrightarrow B$.
     Let $Z$ be a normal variety, and $\varphi : Z \to Y$ a dominant morphism.
-    Since $Z$ can be covered by open affine varieties and local rings are perserved under open subsets, we reduce to the case when $Z$ is an affine normal variety.
+    Since $Z$ can be covered by open affine varieties and local rings are preserved under open subsets, we reduce to the case when $Z$ is an affine normal variety.
     We want to show there exists a ring homomorphism $\alpha : \fO(\hat{Y}) \to \fO(Z)$ such that the following diagram commutes:
     \[ \begin{tikzcd}
         & \fO(\hat{Y}) \arrow[rd, "\exists! ~ \alpha", dashed] &        \\
@@ -244,7 +244,7 @@
 \begin{proof} $ $ \vspace{0pt}
     \begin{itemize} [leftmargin=0cm]
         \item[(a)] $Y$ can be covered by open affine varieties, so we reduce to the case when $Y \subseteq \A^n$ itself is an affine variety.
-        Then by composing with the inclusion morphism $Y \to \A^n$, we futher reduce to the case when $Y = \A^n$, that is we want to show if $f = g / h$ on $\A^n - P$, then we can extend $f$ to a regular function on $Y$.
+        Then by composing with the inclusion morphism $Y \to \A^n$, we further reduce to the case when $Y = \A^n$, that is we want to show if $f = g / h$ on $\A^n - P$, then we can extend $f$ to a regular function on $Y$.
         We show that if a polynomial $h \in k[x_1, \dots, x_n]$ is nonzero on $\A^n - P$, then $f$ is nonzero on $P$.
         We can also assume $P = (0, \dots, 0)$ and $n = 2$ by induction.
         Suppose $h(P) = 0$, then $h$ must have zero constant term, so we can write
@@ -257,7 +257,8 @@
         \end{equation*}
         and since $k$ is algebraically closed, $h(a, y)$ must have a solution $y = b$, so $(a, b)$ is a solution to $h$ that is not equal to $P$, a contradiction.
 
-        \item[(b)] Consider $Y = \A^1$ and $P = 0$, and let $f = \frac{1}{x}$. Then $f$ is regular on $Y - P$ by definition, but it clearly cannot be extended to the entire affine line.
+        \item[(b)] Consider $Y = \A^1$ and $P = 0$, and let $f = 1/x$.
+        Then $f$ is regular on $Y - P$ by definition, but it clearly cannot be extended to the entire affine line.
     \end{itemize}
 \end{proof}
 

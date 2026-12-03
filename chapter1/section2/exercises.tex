@@ -10,15 +10,15 @@
 
 \begin{enumerate} [label=\textbf{\arabic*.}, leftmargin=0cm]
 
-    \item[\textbf{1.}] Prove the ``homogenous Nullstellensatz,'' which says if $\goth{a} \subseteq S$ is a homogenous ideal, and if $f \in S$ is a homogenous polynomial with $\deg{f} > 0$, such that $f(P) = 0$ for all $P \in Z(\goth{a})$ in $\P^n$, then $f^q \in \goth{a}$ for some $q > 0$.
+    \item[\textbf{1.}] Prove the ``homogeneous Nullstellensatz,'' which says if $\goth{a} \subseteq S$ is a homogeneous ideal, and if $f \in S$ is a homogeneous polynomial with $\deg{f} > 0$, such that $f(P) = 0$ for all $P \in Z(\goth{a})$ in $\P^n$, then $f^q \in \goth{a}$ for some $q > 0$.
 
           \begin{proof}
-              We can apply the usual Nullstellensatz by viewing $f$ as a polynomial over $\A^{n + 1}$ and $Z(\goth{a})$ as the set $Z(\goth{a})'$ consisting of all $(n + 1)$-uples $Q = (a_0, \dots, a_{n + 1}) \in \A^{n + 1}$ such that $Q$ is the homogenous coordinate of some point $P \in Z(\goth{a})$.
-              Since $f$ is homogenous, $f(P) = 0$ for $P \in \P^n$ if and only if $f(Q) = 0$ where $P$ has $Q$ as homogenous coordinates.
+              We can apply the usual Nullstellensatz by viewing $f$ as a polynomial over $\A^{n + 1}$ and $Z(\goth{a})$ as the set $Z(\goth{a})'$ consisting of all $(n + 1)$-tuples $Q = (a_0, \dots, a_{n + 1}) \in \A^{n + 1}$ such that $Q$ is the homogeneous coordinate of some point $P \in Z(\goth{a})$.
+              Since $f$ is homogeneous, $f(P) = 0$ for $P \in \P^n$ if and only if $f(Q) = 0$ where $P$ has $Q$ as homogeneous coordinates.
               Thus, $f^q \in \goth{a}$ by the Nullstellensatz.
           \end{proof}
 
-    \item[\textbf{2.}] For a homogenous ideal $\goth{a} \subseteq S$, show that the following conditions are equivalent:
+    \item[\textbf{2.}] For a homogeneous ideal $\goth{a} \subseteq S$, show that the following conditions are equivalent:
           \begin{itemize}
               \item[(i)] $Z(\goth{a}) = \emptyset$;
 
@@ -29,7 +29,7 @@
 
           \begin{proof}
               (i) $\Rightarrow$ (ii) Let $S = k[x_0, \dots, x_n]$.
-              If $Z(\goth{a}) \empty$, then all homogenous polynomials in $S$ with degree $> 0$ are in $\sqrt{\goth{a}}$ by the Nullstellensatz, so we have $S_+ \subseteq \sqrt{\goth{a}}$.
+              If $Z(\goth{a}) \empty$, then all homogeneous polynomials in $S$ with degree $> 0$ are in $\sqrt{\goth{a}}$ by the Nullstellensatz, so we have $S_+ \subseteq \sqrt{\goth{a}}$.
               If $\sqrt{\goth{a}}$ contains any element in $S - S_+$, then $\sqrt{\goth{a}}$ contains an element in $S_0$, which is a unit.
               Hence, $\sqrt{\goth{a}} = S$.
 
@@ -40,7 +40,7 @@
           \end{proof}
 
     \item[\textbf{4.}] \begin{itemize}
-              \item[(a)] There is a $1$-$1$ inclusion-reversing correspondence between algebraic sets in $\P^n$, and homogenous radicals of $S$ not equal $S_+$, given by $Y \mapsto I(Y)$ and $\goth{a} \mapsto Z(\goth{a})$.
+              \item[(a)] There is a $1$-$1$ inclusion-reversing correspondence between algebraic sets in $\P^n$, and homogeneous radicals of $S$ not equal $S_+$, given by $Y \mapsto I(Y)$ and $\goth{a} \mapsto Z(\goth{a})$.
                     \textit{Note:} Since $S_+$ does not occur in this correspondence, it is sometimes called the \textit{irrelevant} maximal ideal of $S$.
 
               \item[(b)] An algebraic set $Y \subseteq \P^n$ is irreducible if and only if $I(Y)$ is a prime ideal.
@@ -52,9 +52,9 @@
               \begin{itemize} [leftmargin=0cm]
                   \item[(a)] Only the last part that states $S_+$ does not occur in this correspondence is new. Indeed, $I(Y) \supseteq S_+$ for some algebraic set $Y = Z(\goth{a})$, then $Z(\goth{a}) = \emptyset$ b (I, Ex. 2.2), and any constant polynomial $f \in S_0$ vacuously satisfies $f(P) = 0$ for all $P \in Z(\goth{a})$. Hence, $I(Y) = S$.
 
-                  \item[(b)] By the $1$-$1$ correspondence from (a), $I(Y)$ is a homogenous ideal, so it is sufficient to show for any two homogenous elements $f$, $g$, that $fg \in I(Y)$ implies $f \in I(Y)$ or $g(Y)$. Indeed, if $fg \in I(Y)$, then $Y \subseteq Z(fg) = Z(f) \cup Z(g)$, thus $Y = (Y \cap Z(f)) \cup (Y \cap Z(g))$ both being closed subsets of $Y$. Since $Y$ is irreducible, we have either $Y = Y \cap Z(f)$, in which case $Y \subseteq Z(f)$, or $Y \subseteq Z(g)$. Hence, either $f \in I(Y)$ or $g \in I(Y)$.
+                  \item[(b)] By the $1$-$1$ correspondence from (a), $I(Y)$ is a homogeneous ideal, so it is sufficient to show for any two homogeneous elements $f$, $g$, that $fg \in I(Y)$ implies $f \in I(Y)$ or $g(Y)$. Indeed, if $fg \in I(Y)$, then $Y \subseteq Z(fg) = Z(f) \cup Z(g)$, thus $Y = (Y \cap Z(f)) \cup (Y \cap Z(g))$ both being closed subsets of $Y$. Since $Y$ is irreducible, we have either $Y = Y \cap Z(f)$, in which case $Y \subseteq Z(f)$, or $Y \subseteq Z(g)$. Hence, either $f \in I(Y)$ or $g \in I(Y)$.
 
-                        Conversely, let $\goth{p}$ be a homogenous prime ideal, and suppose that $Z(\goth{p}) = Y_1 \cup Y_2$. Then $\goth{p} = I(Y_1) \cap I(Y_2)$, so either $\goth{p} = I(Y_1)$ or $\goth{p} = I(Y_2)$. Thus, $Z(\goth{p}) = Y_1$ or $Y_2$, hence it is irreducible.
+                        Conversely, let $\goth{p}$ be a homogeneous prime ideal, and suppose that $Z(\goth{p}) = Y_1 \cup Y_2$. Then $\goth{p} = I(Y_1) \cap I(Y_2)$, so either $\goth{p} = I(Y_1)$ or $\goth{p} = I(Y_2)$. Thus, $Z(\goth{p}) = Y_1$ or $Y_2$, hence it is irreducible.
 
                   \item[(c)] $I(\P^n) = (0)$, which is a prime ideal.
               \end{itemize}
@@ -67,7 +67,7 @@
 
           \begin{proof} $ $ \vspace{0pt}
               \begin{itemize} [leftmargin=0cm]
-                  \item[(a)] $\P^n$ is covered by the open set $U_i$ defined the non-vanshing of the $i$th homogenous coordinate, each of which is homeomorphic to the affine plane $\A^n$.
+                  \item[(a)] $\P^n$ is covered by the open set $U_i$ defined the non-vanishing of the $i$th homogeneous coordinate, each of which is homeomorphic to the affine plane $\A^n$.
                         The affine plane is a noetherian topological space, so it suffices to show a finite union of noetherian topological spaces is also noetherian.
                         An equivalent condition for a space to be noetherian is if every subset is quasi-compact by (A.M. p. 79). If $Y$ is any subset of $\P^n$, then $Y = Y \cap \bigcup U_i$, each of which is quasi-compact in the induced topology of $U_i$, so $Y$ is a finite union of quasi-compact sets. Hence, $Y$ is quasi-compact.
 
@@ -75,10 +75,10 @@
               \end{itemize}
           \end{proof}
 
-    \item[\textbf{6.}] If $Y$ is a projective variety with homogenous coordinate ring $S(Y)$, show that $\dim{S(Y)} = \dim{Y} + 1$.
+    \item[\textbf{6.}] If $Y$ is a projective variety with homogeneous coordinate ring $S(Y)$, show that $\dim{S(Y)} = \dim{Y} + 1$.
 
           \begin{proof}
-              Let $\varphi_i : U_i \to \A^n$ be the homeomoprhism of (2.2),  let $Y_i$ be the affine variety $\varphi_i(Y \cap U_i)$, and let $A(Y_i)$ be its affine coordinate ring. If $g(y_1, \dots, y_n)$ is an element of $A(Y_i)$, then define the map $A(Y_i) \rightarrow S(Y)_{x_i}$ as $g(x_0 / x_i, \dots, x_n / x_i)$, or equivalently $g \mapsto \varphi_i^* g = g \circ \varphi_i$; thus we can identify $A(Y_i)$ with the subring of elements of degree $0$ of the localized ring $S(Y)_{x_i}$. Then, $S(Y)_{x_i} \simeq A(Y_i)[x_i, x_i^{-1}]$ since every monomial in $k[x_0, \dots, x_n]$ can be written as
+              Let $\varphi_i : U_i \to \A^n$ be the homeomorphism of (2.2),  let $Y_i$ be the affine variety $\varphi_i(Y \cap U_i)$, and let $A(Y_i)$ be its affine coordinate ring. If $g(y_1, \dots, y_n)$ is an element of $A(Y_i)$, then define the map $A(Y_i) \rightarrow S(Y)_{x_i}$ as $g(x_0 / x_i, \dots, x_n / x_i)$, or equivalently $g \mapsto \varphi_i^* g = g \circ \varphi_i$; thus we can identify $A(Y_i)$ with the subring of elements of degree $0$ of the localized ring $S(Y)_{x_i}$. Then, $S(Y)_{x_i} \simeq A(Y_i)[x_i, x_i^{-1}]$ since every monomial in $k[x_0, \dots, x_n]$ can be written as
               \begin{equation*}
                   x_0^{d_0} \cdots x_i^{d_i} \cdots x_n^{d_n} = \frac{x_0^{d_0} \cdots \widehat{x_i^{d_i}} \cdots x_n^{d_n}}{x_i^{d_0 + \cdots + \widehat{d_i} + \cdots + d_n}} x_i^{d_0 + \cdots + d_n},
               \end{equation*}
@@ -104,13 +104,13 @@
               \end{itemize}
           \end{proof}
 
-    \item[\textbf{8.}] A projective variety $Y \subseteq \P^n$ has dimension $n - 1$ if and only if it is the zero set of a single irreducible homogenous polynomial $f$ of positive degree. $Y$ is called a \textit{hypersurface} in $\P^n$.
+    \item[\textbf{8.}] A projective variety $Y \subseteq \P^n$ has dimension $n - 1$ if and only if it is the zero set of a single irreducible homogeneous polynomial $f$ of positive degree. $Y$ is called a \textit{hypersurface} in $\P^n$.
 
           \begin{proof}
               If $Y$ has dimension $n - 1$, then by (1.13) $Y$ is the union of affine varieties $Y_i$ of dimension $n - 1$.
-              By the map $\beta$ in the proof of (2.2) and (1.13), each $Y_i$ is the zero set of an irreducible homogenous polynomial $f$ of positive degree.
+              By the map $\beta$ in the proof of (2.2) and (1.13), each $Y_i$ is the zero set of an irreducible homogeneous polynomial $f$ of positive degree.
               Hence, $$Y = \bigcup Y_i = \bigcup_{Y_i \neq \emptyset} Z(f_i) = Z(f_0 \cdots f_n).$$
-              Conversely, if $Y = Z(f)$ for some homogenous polynomial $f$ of positive degree, then $Y_i = Z(\alpha(f))$ where $\alpha$ is the map defined in the proof of (2.2).
+              Conversely, if $Y = Z(f)$ for some homogeneous polynomial $f$ of positive degree, then $Y_i = Z(\alpha(f))$ where $\alpha$ is the map defined in the proof of (2.2).
               Hence, $\dim{Y} = \dim{Y_i} = n - 1$ by (1.13) and (Ex. 2.6).
           \end{proof}
 
@@ -120,15 +120,15 @@
           This is called the $d$-uple \textit{embedding} of $\P^n$ in $\P^N$.
           For example, if $n = 1$, $d = 2$, then $N = 2$, and the image of $Y$ of the $2$-uple embedding of $\P^1$ in $\P^2$ is a conic.
           \begin{itemize}
-              \item[(a)] Let $\theta : k[y_0, \dots, y_N] \to k[x_0, \dots, x_n]$ be the homomorphism defined by sending $y_i$ to $M_i$, and let $\goth{a}$ be the kernel of $\theta$. Then $\goth{a}$ is a homogenous prime ideal, and so $Z(\goth{a})$ is a projective variety in $\P^N$.
+              \item[(a)] Let $\theta : k[y_0, \dots, y_N] \to k[x_0, \dots, x_n]$ be the homomorphism defined by sending $y_i$ to $M_i$, and let $\goth{a}$ be the kernel of $\theta$. Then $\goth{a}$ is a homogeneous prime ideal, and so $Z(\goth{a})$ is a projective variety in $\P^N$.
               \item[(b)] Show that the image of $\rho_d$ is exactly $Z(\goth{a})$.
-              \item[(c)] Now show that $\rho_d$ is a homeomoprhism of $\P^n$ onto the projective varieety $Z(\goth{a})$.
+              \item[(c)] Now show that $\rho_d$ is a homeomoprhism of $\P^n$ onto the projective variety $Z(\goth{a})$.
               \item[(d)] Show that the twisted cubic curve in $\P^3$ (Ex. 2.9) is equal to the $3$-uple embedding of $\P^1$ in $\P^3$, for suitable choice of coordinates.
           \end{itemize}
 
           \begin{proof} $ $ \vspace{0pt}
               \begin{itemize} [leftmargin=0cm]
-                  \item[(a)] The image of $\theta$ is an integral domain, so $\goth{a}$ is a prime ideal, and it is clearly homogenous since each $y_i$ is sent to a polynomial of same degree.
+                  \item[(a)] The image of $\theta$ is an integral domain, so $\goth{a}$ is a prime ideal, and it is clearly homogeneous since each $y_i$ is sent to a polynomial of same degree.
 
                   \item[(b)] If $Q \in \im{\rho_d}$, then $Q = \rho_d(P)$ for some $P \in \P^n$, for any $f \in \goth{a}$ we have
                         \begin{equation*}
@@ -142,7 +142,7 @@
 
                   \item[(c)] $\rho_d$ is clearly bijective, so it will be sufficient to show that the closed sets of $\P^n$ are identified with the closed sets of $Z(\goth{a})$ by $\rho_d$. Let $Y \subseteq \P^n$ be a closed subset, so $Y = Z(T)$ for some subset $T \subseteq k[x_0, \dots, x_n]$, then it is easy to see that $\rho_d(Y) = Z(\theta^{-1}(T)) \cap Z(\goth{a})$. Conversely, let $W$ be a closed subset of $Z(\goth{a})$. Let $\overline{W}$ be its closure in $\P^N$. This is an algebraic set, so $\overline{W} = Z(T')$ for some $T' \subseteq k[y_0, \dots, y_N]$, hence $\rho_d^{-1}(W) = \rho_d^{-1}(\overline{W}) = Z(\theta(T'))$.
 
-                  \item[(d)] Let $(S, T)$ and $(X, Y, Z, W)$ be homogenous coordinates of $\P^1$ and $\P^3$, respectively. Then, the $3$-uple embedding of $\P^1$ in $\P^3$ is given by
+                  \item[(d)] Let $(S, T)$ and $(X, Y, Z, W)$ be homogeneous coordinates of $\P^1$ and $\P^3$, respectively. Then, the $3$-uple embedding of $\P^1$ in $\P^3$ is given by
                         \begin{equation*}
                             (S, T) \mapsto (S^3, S^2 T, ST^2, T^3).
                         \end{equation*}
@@ -157,17 +157,17 @@
     \item[\textbf{14.}] \textit{Segre Embedding.} Let $\psi : \P^r \times \P^s \to \P^N$ be the map defined by sending the ordered pair $(a_0, \dots, a_r) \times (b_0, \dots, b_s)$ to $(\dots, a_i b_j, \dots)$ in lexicographic order, where $N = rs + r + s$. Note that $\psi$ is well-defined and injective. It is called the \textit{Segre embedding}. Show that the image of $\psi$ is a \textit{subvariety} of $\P^N$.
 
           \begin{proof}
-              Let the homogenous coordinates of $\P^N$ be $\{ z_{ij} \mid i = 0, \dots, r, j = 0, \dots, s \}$, and let $\goth{a}$ be the kernel of the homomorphism $\theta : k[\{ z_{ij} \}] \to k[x_0, \dots, x_r, y_0, \dots, y_s]$ which sends $z_{ij}$ to $x_i y_j$. If $P \in \im{\psi}$, then $P = \psi(Q, R)$ for some $Q \in \P^r$ and $R \in \P^s$, then for any $f \in \goth{a}$ we have
+              Let the homogeneous coordinates of $\P^N$ be $\{ z_{ij} \mid i = 0, \dots, r, j = 0, \dots, s \}$, and let $\goth{a}$ be the kernel of the homomorphism $\theta : k[\{ z_{ij} \}] \to k[x_0, \dots, x_r, y_0, \dots, y_s]$ which sends $z_{ij}$ to $x_i y_j$. If $P \in \im{\psi}$, then $P = \psi(Q, R)$ for some $Q \in \P^r$ and $R \in \P^s$, then for any $f \in \goth{a}$ we have
               \begin{equation*}
                   f(P) = f(\psi(Q, R)) = \theta(f)(Q, R) = 0 \implies P \in Z(\goth{a}).
               \end{equation*}
-              Conversely, viewing points of $\P^N$ as $(r + 1)\times(s + 1)$-matrices, the variety $Z(\goth{a})$ is defined as the vanshing of all $2\times2$-minors, i.e. $z_{ij}z_{kl} = z_{il}z_{jk}$ for all $0 \leq i, k \leq r$ and $0 \leq j, l \leq s$. This means $\{ z_{ij} \} \in Z(\goth{a})$ has rank $1$, so it can be expressed as the outer product of two vectors in $k^{r + 1}$ and $k^{s + 1}$, which is exactly the mapping defined by $\psi$.
+              Conversely, viewing points of $\P^N$ as $(r + 1)\times(s + 1)$-matrices, the variety $Z(\goth{a})$ is defined as the vanishing of all $2\times2$-minors, i.e. $z_{ij}z_{kl} = z_{il}z_{jk}$ for all $0 \leq i, k \leq r$ and $0 \leq j, l \leq s$. This means $\{ z_{ij} \} \in Z(\goth{a})$ has rank $1$, so it can be expressed as the outer product of two vectors in $k^{r + 1}$ and $k^{s + 1}$, which is exactly the mapping defined by $\psi$.
           \end{proof}
 
     \item[\textbf{15.}] \textit{Quadric Surface in $\P^3$.} Consider the surface $Q$ (a \textit{surface} is a variety of dimension $2$) in $\P^3$ defined by the equation $xy - zw = 0$.
           \begin{itemize}
               \item[(a)] Show that $Q$ is equal to the Segre embedding of $\P^1 \times \P^1$ in $\P^3$, for suitable choice of coordinates.
-              \item[(b)] Show that $Q$ contains two families of lines (a \textit{line} is a linear variety of dimension $1$) $\{ L_t \}$, $\{ M_t \}$, each parametrized by $t \in \P^1$, with the proeprties that if $L_t \neq L_u$, then $L_t \cap L_u = \emptyset$; if $M_t \neq M_u$, $M_t \cap M_u = \emptyset$, and for all $t$, $u$, $L_t \cap M_u = \text{one point}$.
+              \item[(b)] Show that $Q$ contains two families of lines (a \textit{line} is a linear variety of dimension $1$) $\{ L_t \}$, $\{ M_t \}$, each parametrized by $t \in \P^1$, with the properties that if $L_t \neq L_u$, then $L_t \cap L_u = \emptyset$; if $M_t \neq M_u$, $M_t \cap M_u = \emptyset$, and for all $t$, $u$, $L_t \cap M_u = \text{one point}$.
               \item[(c)] Show that $Q$ contains other curves besides these lines, and deduce that the Zariski topology on $Q$ is not homeomoprhic via $\psi$ to the product topology on $\P^1 \times \P^1$ (where each $\P^1$ has its Zariski topology).
           \end{itemize}
 
@@ -217,7 +217,7 @@
 %     \item[(a)] If $T_1 \subseteq T_2$ are subsets of $S^h$, then $Z(T_1) \supseteq Z(T_2)$.
 %     \item[(b)] If $Y_1 \subseteq Y_2$ are subsets of $\P^n$, then $I(Y_1) \supseteq I(Y_2)$.
 %     \item[(c)] For any two subsets $Y_1$, $Y_2$ of $\P^n$, $I(Y_1 \cup Y_2) = I(Y_1) \cap I(Y_2)$.
-%     \item[(d)] If $\goth{a} \subseteq S$ is a homogenous ideal with $Z(\goth{a}) \neq \emptyset$, then $I(Z(\goth{a})) = \sqrt{\goth{a}}$.
+%     \item[(d)] If $\goth{a} \subseteq S$ is a homogeneous ideal with $Z(\goth{a}) \neq \emptyset$, then $I(Z(\goth{a})) = \sqrt{\goth{a}}$.
 %     \item[(e)] For any subset $Y \subseteq \P^n$, $Z(I(Y)) = \overline{Y}$.
 % \end{itemize}
 
@@ -227,7 +227,7 @@
 %     \item[(b)] Let $Y \subseteq \A^3$ be the twisted cubic of (Ex. 1.2). Its projective closure $\overline{Y} \subseteq \P^3$ is called the \textit{twisted cubic curve} in $\P^3$. Find generators for $I(Y)$ and $I(\overline{Y})$, and use this example to show that if $f_1, \dots, f_r$ generated $I(Y)$, then $\beta(f_1), \dots, \beta(f_r)$ do \textit{not} necessarily generated $I(\overline{Y})$.
 % \end{itemize}
 
-% \item \textit{The Cone Over a Projective Variety.} Let $Y \subseteq \P^n$ be a nonempty algebraic set, and let $\theta : \A^{n + 1} - \{(0, \dots, 0) \} \to \P^n$ be the map which sends the point with affine coordinates $(a_0, \dots, a_n)$ to the point with homogenous coordinates $(a_0, \dots, a_n)$. We define the \textit{affine cone} over $Y$ to be
+% \item \textit{The Cone Over a Projective Variety.} Let $Y \subseteq \P^n$ be a nonempty algebraic set, and let $\theta : \A^{n + 1} - \{(0, \dots, 0) \} \to \P^n$ be the map which sends the point with affine coordinates $(a_0, \dots, a_n)$ to the point with homogeneous coordinates $(a_0, \dots, a_n)$. We define the \textit{affine cone} over $Y$ to be
 % \begin{equation*}
 %     C(Y) = \theta^{-1}(Y) \cup \{ (0, \dots, 0) \}.
 % \end{equation*}
